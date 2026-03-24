@@ -27,13 +27,13 @@ export const Carrousel: React.FC<CarrouselProps> = ({
 }) => {
 
   const exampleItems: CarrouselItem[] = [
-    { src: '/public/carrusel/foto1.webp', alt: 'Foto 1', description: 'Lo dijo Wanda Nara "Él me guustó, parece sincero. Lo veo y lo quiero." Asi inició nuestra historia de amor en 2023.' },
-    { src: '/public/carrusel/foto2.webp', alt: 'Foto 2', description: 'Firmamos "Contrato" en el Faro. Lugar que guarda nuestro primer beso.' },
-    { src: '/public/carrusel/foto3.webp', alt: 'Foto 3', description: 'Con una empanada de "La Meca", me pidio ser su novia (Karen)'},
-    { src: '/public/carrusel/foto4.webp', alt: 'Foto 4', description: '"Camping UOM, un paraiso" - dijo Andrés. Y fue ahí donde un tornado (Sin ánimos de exagerar) se llevo mi par de medias favoritas. (Karen) ' },
-    { src: '/public/carrusel/foto5.webp', alt: 'Foto 5', description: 'Polémico pero la pizza mas rica es la de Ugi´s dijo Karen. (Vengan de a uno), Andrés se queda con la de Las Cuartetas. (Vean la caja)'},
-    { src: '/public/carrusel/foto6.webp', alt: 'Foto 6', description: 'Subimos un millon y medio de kilometros en el monte mas alto de toda la republica de la cumbresita donde un monje c***ado llamado Wank (Seguro no era monje) decidió que era buena idea poner un totem horrible. (Andrés)' },
-    { src: '/public/carrusel/foto7.webp', alt: 'Foto 7', description: 'Para los que quieran saber... Sí. Se arrodillo perfectamente. (Karen) Para los que quieran saber... Sí. Se emocionó.(Andrés) ' },
+    { src: '/carrusel/foto1.webp', alt: 'Foto 1', description: 'Lo dijo Wanda Nara "Él me guustó, parece sincero. Lo veo y lo quiero." Asi inició nuestra historia de amor en 2023.' },
+    { src: '/carrusel/foto2.webp', alt: 'Foto 2', description: 'Firmamos "Contrato" en el Faro. Lugar que guarda nuestro primer beso.' },
+    { src: '/carrusel/foto3.webp', alt: 'Foto 3', description: 'Con una empanada de "La Meca", me pidio ser su novia (Karen)'},
+    { src: '/carrusel/foto4.webp', alt: 'Foto 4', description: '"Camping UOM, un paraiso" - dijo Andrés. Y fue ahí donde un tornado (Sin ánimos de exagerar) se llevo mi par de medias favoritas. (Karen) ' },
+    { src: '/carrusel/foto5.webp', alt: 'Foto 5', description: 'Polémico pero la pizza mas rica es la de Ugi´s dijo Karen. (Vengan de a uno), Andrés se queda con la de Las Cuartetas. (Vean la caja)'},
+    { src: '/carrusel/foto6.webp', alt: 'Foto 6', description: 'Subimos un millon y medio de kilometros en el monte mas alto de toda la republica de la cumbresita donde un monje c***ado llamado Wank (Seguro no era monje) decidió que era buena idea poner un totem horrible. (Andrés)' },
+    { src: '/carrusel/foto7.webp', alt: 'Foto 7', description: 'Para los que quieran saber... Sí. Se arrodillo perfectamente. (Karen) Para los que quieran saber... Sí. Se emocionó.(Andrés) ' },
   ];
 
   const data = items && items.length > 0 ? items : exampleItems;

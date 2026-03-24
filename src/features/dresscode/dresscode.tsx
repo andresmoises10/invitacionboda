@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import dresscodeImg from '../../assets/dresscode.webp';
+import vestidoRojoImg from '../../assets/vestidorojo.webp';
 
 export const Dresscode = () => {
     const [modalOpen, setModalOpen] = useState(false);
@@ -8,7 +10,7 @@ export const Dresscode = () => {
             <div className="flex flex-col items-center justify-center gap-2 text-center">
                 <h3 className="text-center text-4xl sm:text-5xl great-vibes-regular tracking-wide max-w-xs sm:max-w-none">Codigo de vestimenta</h3>
                 <h5 className="tinos-regular text-lg sm:text-xl">Formal</h5>
-                <img src="/src/assets/dresscode.webp" alt="save the date" width="200" height="auto" />
+                <img src={dresscodeImg} alt="dresscode" width="200" height="auto" />
                 <h6 className="text-xl sm:text-2xl tinos-regular max-w-xs sm:max-w-none">¡Atención invitados!</h6>
                 <p className="text-center tinos-regular text-base sm:text-xl w-full max-w-[280px] sm:max-w-[500px]">
                     El blanco y los tonos claros son propiedad exclusiva de la novia. El{' '}
@@ -40,7 +42,7 @@ export const Dresscode = () => {
                         </button>
                         <h4 className="great-vibes-regular text-3xl text-[#A66D60]">Prohibido</h4>
                         <img
-                            src="/src/assets/vestidorojo.webp"
+                            src={vestidoRojoImg}
                             alt="Color rojo prohibido"
                             className="w-full max-h-[60vh] object-contain rounded-lg"
                         />
