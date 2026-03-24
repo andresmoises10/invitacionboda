@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+.great-vibes-regular {
+    font-family: "Great Vibes", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body{
+    background-color: #F5F5F5;
+    overflow-x: hidden;
+}
+
+.tinos-regular {
+    font-family: "Tinos", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.prueba-fuente{
+    font-family: "Raleway", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.prueba-cormorant{
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.prueba-titulo{
+    font-family: "Parisienne", serif;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.tinos-bold {
+    font-family: "Tinos", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.tinos-regular-italic {
+    font-family: "Tinos", serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.tinos-bold-italic {
+    font-family: "Tinos", serif;
+    font-weight: 700;
+    font-style: italic;
+}
+
+#nombre::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}

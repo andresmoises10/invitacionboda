@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.primary-color {
+    background-color: #A66D60;
+}
+
+.text-color {
+    color: #A66D60;
+}
