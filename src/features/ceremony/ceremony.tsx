@@ -24,7 +24,7 @@ export const Ceremony = () => {
 
             <h5 className="tinos-regular text-lg sm:text-xl mt-4 max-w-xs sm:max-w-none">Capilla Sagrado Corazón de Jesús</h5>
 
-            <h3 className="font-light text-base sm:text-xl my-4 tracking-normal sm:tracking-widest max-w-xs sm:max-w-none">20:30hs | <span>Guadarrama 2374</span></h3>
+            <h3 className="font-light text-base sm:text-xl my-4 tracking-normal sm:tracking-widest max-w-xs sm:max-w-none">20:00hs | <span>Guadarrama 2374</span></h3>
 
             <div className="hidden md:block w-72 h-48 rounded-lg overflow-hidden mb-4 shadow-sm">
                 <iframe

@@ -87,7 +87,16 @@ const MusicPlayer = forwardRef<MusicPlayerHandle>((_, ref) => {
         onMouseDown={(e) => (e.currentTarget.style.transform = "scale(0.9)")}
         onMouseUp={(e) => (e.currentTarget.style.transform = "scale(1)")}
       >
-        {playing ? "⏸" : "▶"}
+        {playing ? (
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="white">
+            <rect x="5" y="4" width="4" height="16" rx="1" />
+            <rect x="15" y="4" width="4" height="16" rx="1" />
+          </svg>
+        ) : (
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="white">
+            <polygon points="6,3 20,12 6,21" />
+          </svg>
+        )}
       </button>
     </>
   );

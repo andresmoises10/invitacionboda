@@ -38,9 +38,10 @@ const MusicIcon = () => (
 );
 
 const events: TimelineEvent[] = [
-  { time: "21:00", title: "Ceremonia religiosa", description: "Inicio de la celebración en la iglesia", icon: <ChurchIcon /> },
-  { time: "22:00", title: "Llegada de novios y civil", description: "Ceremonia y entrada de los novios en el salón",       icon: <RingsIcon /> },
-  { time: "23:00", title: "Cena",             description: "Brindis y banquete de celebración",        icon: <UtensilsIcon /> },
+  { time: "20:00", title: "Ceremonia religiosa", description: "Inicio de la celebración en la iglesia", icon: <ChurchIcon /> },
+  { time: "22:00", title: "Llegada de novios y recepción", description: "Entrada de los novios en el salón y recepción",       icon: <UtensilsIcon /> },
+  { time: "22:45", title: "Ceremonia Civil",             description: "Ceremonia civil",        icon: <RingsIcon /> },
+  { time: "23:30", title: "Cena",             description: "Brindis y banquete de celebración",        icon: <UtensilsIcon /> },
   { time: "00:00", title: "Fiesta",           description: "Baile y celebración hasta el amanecer",    icon: <MusicIcon /> },
 ];
 

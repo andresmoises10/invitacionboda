@@ -47,7 +47,8 @@ export default function ConfirmarAsistencia() {
 
 
             <h2 className="text-white">Confirmar asistencia</h2>
-            <h3 className="text-white mb-2">El valor de la entrada es de $100.000</h3>
+            <h3 className="text-white mb-2">El valor de la entrada es de $107.000</h3>
+            <h2 className="text-white">Alias: andres.moises.nx</h2>
 
             <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 4 }}>
                 <input
